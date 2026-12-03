@@ -1,0 +1,6 @@
+Validation summary
+==================
+Unit test command exit code: 0
+Benchmark command exit code: 0
+Benchmark rows: 5
+Charts present: True insertion chart; True extraction chart

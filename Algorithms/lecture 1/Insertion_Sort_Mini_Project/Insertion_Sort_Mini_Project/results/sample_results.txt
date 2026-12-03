@@ -1,0 +1,12 @@
+Example measured results (runtime varies by computer):
+
+Input type        n      time_ms     comparisons      shifts
+Sorted            100      0.0118             99            0
+Sorted           1000      0.0980            999            0
+Sorted           5000      0.8884           4999            0
+Reverse-sorted    100      0.5569           4950         4950
+Reverse-sorted   1000     61.4939         499500       499500
+Reverse-sorted   5000   1508.4630       12497500     12497500
+Random            100      0.4082           2597         2502
+Random           1000     27.8076         253213       252225
+Random           5000    786.0361        6345469      6340474

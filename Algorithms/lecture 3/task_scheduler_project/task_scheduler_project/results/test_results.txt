@@ -1,0 +1,22 @@
+Command: /opt/pyvenv/bin/python -m unittest discover -s tests -v
+Exit code: 0
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 772, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/connection.py", line 37, in get_or_create_client
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/daemon.py", line 124, in start_daemon
+TimeoutError: Timed out waiting for artifact tool daemon socket. Set ARTIFACT_TOOL_RPC_DAEMON_STARTUP_TIMEOUT_S=<seconds> to increase the limit.
+test_empty_extract_returns_none (test_task_scheduler.TaskSchedulerTests.test_empty_extract_returns_none) ... ok
+test_equal_priorities_are_fifo (test_task_scheduler.TaskSchedulerTests.test_equal_priorities_are_fifo) ... ok
+test_extracts_highest_priority_first (test_task_scheduler.TaskSchedulerTests.test_extracts_highest_priority_first) ... ok
+test_length_and_pending_order (test_task_scheduler.TaskSchedulerTests.test_length_and_pending_order) ... ok
+test_peek_does_not_remove (test_task_scheduler.TaskSchedulerTests.test_peek_does_not_remove) ... ok
+test_rejects_empty_name (test_task_scheduler.TaskSchedulerTests.test_rejects_empty_name) ... ok
+test_rejects_non_integer_priority (test_task_scheduler.TaskSchedulerTests.test_rejects_non_integer_priority) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK
